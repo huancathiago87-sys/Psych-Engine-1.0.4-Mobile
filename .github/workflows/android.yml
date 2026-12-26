@@ -13,9 +13,7 @@ jobs:
     name: Android Build
     runs-on: ubuntu-latest
     permissions:
-        contents: write
-        actions: write
-      #write-all
+      contents: read
 
     steps:
       - uses: actions/checkout@main
