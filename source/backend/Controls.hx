@@ -5,7 +5,8 @@ import flixel.input.gamepad.FlxGamepadInputID;
 import flixel.input.gamepad.mappings.FlxGamepadMapping;
 import flixel.input.keyboard.FlxKey;
 import flixel.input.actions.FlxActionInput;
-import flixel.input.actions.FlxActionInputDigitalIFlxInput;
+import flixel.input.actions.FlxActionDigital;
+import flixel.input.actions.FlxActionInputDigital.FlxActionInputDigitalIFlxInput;
 #if mobile
 import mobile.flixel.FlxButton;
 import mobile.flixel.FlxHitbox;
